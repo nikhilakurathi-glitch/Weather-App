@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Search cities and view detailed current weather, 7-day forecasts, visual charts, and outdoor planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
